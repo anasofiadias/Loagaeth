@@ -1,33 +1,67 @@
 # Loagaeth
-Análise dos grupos alfanuméricos presentes em Sloane MS 3189
 
-Introduction to the Project:
+## Análise dos grupos alfanuméricos presentes em Sloane MS 3189
 
-Welcome to my project on the analysis of alphanumeric groups in the Sloane MS 3189 manuscript. This research delves into the mystical texts associated with John Dee’s Enochian magic.
+### Introduction to the Project
 
-Purpose and Goals:
+Welcome to my research project dedicated to the analysis of the groups of letters recorded in Sloane MS 3189, commonly known as the *Liber Loagaeth*.
 
-The goal of this project is to provide a comprehensive analysis of the Loagaeth text, exploring its structure and significance within the context of Enochian magic.
+This investigation focuses on the manuscript associated with John Dee and Edward Kelley, examining its textual structure, historical context, and possible linguistic and symbolic characteristics.
 
-Methodology:
+### Purpose and Goals
 
-Our approach involves a detailed examination of the manuscript, utilizing both traditional and digital methods to decode and interpret the alphanumeric groups.
+The primary objective of this project is to provide a systematic and critical analysis of the *Liber Loagaeth*, with particular attention to the structure, distribution, recurrence, and internal relationships of its groups of letters.
 
-Findings and Insights:
+The research seeks to identify verifiable patterns while distinguishing documented evidence from hypotheses and interpretations.
 
-Preliminary findings suggest intriguing patterns that may shed light on the esoteric knowledge encoded within the manuscript. Further analysis is ongoing.
+### Methodology
 
-Call to Action:
+My approach combines historical manuscript examination, palaeographic analysis, critical transcription, and digital methods of textual investigation.
 
-I welcome feedback, collaboration, and any insights from fellow researchers and enthusiasts. Feel free to contribute or reach out with any questions!
+My revised transcription of Sloane MS 3189, completed in 2023 after research conducted between 2009 and 2023, involved examining the original manuscript and comparing it with earlier transcriptions.
 
-Acknowledgments:
+The investigation includes:
 
- I gratefully acknowledge the British Library for its preservation of the original manuscripts and the work of Joseph H. Peterson and Kevin, whose transcriptions provided important comparative references. My revised transcription of Sloane MS 3189 is the result of independent research, including critical examination of the manuscript and comparison with earlier transcriptions.
+- Critical examination and transcription of the manuscript.
+- Comparison with previous transcriptions.
+- Identification and analysis of recurring groups of letters.
+- Examination of prefixes, suffixes, and letter distributions.
+- Investigation of structural and positional relationships within the corpus.
+- Development and application of digital tools for textual searches, regular expressions, and combinatorial analysis.
+- Identification and correction of transcription errors whenever supported by available evidence.
 
-Algumas composições / Arranjos musicais meus podem ser ouvidos em https://audio.com/ana-sofia-antao
+Particular attention is given to the distinction between the original manuscript, its transcription, and subsequent interpretations.
 
+### Findings and Insights
 
-Thanks Copilot! 
+The ongoing investigation has revealed textual regularities and recurring structures that warrant further examination.
 
-:)
+These observations are treated as research findings requiring critical evaluation rather than as definitive evidence of a particular linguistic system or encoded message.
+
+The project remains open to revision as new evidence, improved manuscript images, and further analytical methods become available.
+
+### Call to Action
+
+I welcome constructive feedback, scholarly discussion, and contributions from researchers interested in the *Liber Loagaeth*, historical manuscripts, palaeography, textual analysis, and related fields.
+
+Critical observations supported by verifiable evidence are particularly welcome.
+
+### Acknowledgments
+
+I gratefully acknowledge the British Library for preserving the original Sloane manuscripts and making them accessible for research.
+
+I also acknowledge the work of Joseph H. Peterson and Kevin, whose previous transcriptions of the *Liber Loagaeth* provided valuable comparative references during my investigation.
+
+My revised transcription of Sloane MS 3189 is the result of independent research, including critical examination of the original manuscript and comparison with earlier transcriptions.
+
+---
+
+### Musical Compositions and Arrangements
+
+Some of my musical compositions and arrangements can be heard on:
+
+🎵 [Ana Sofia Antão — Audio.com](https://audio.com/ana-sofia-antao)
+
+---
+
+**Thanks, Copilot! :)**
