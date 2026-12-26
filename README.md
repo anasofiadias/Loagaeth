@@ -23,7 +23,7 @@ I welcome feedback, collaboration, and any insights from fellow researchers and 
 
 Acknowledgments:
 
-Special thanks to the British Library for providing access to the Sloane manuscripts, and to Joseph H. Peterson and Kevin for their previous transcription work on the Liber Loagaeth, which I consulted during my research. I gratefully acknowledge the British Library for its preservation of the original manuscripts and the work of Joseph H. Peterson and Kevin, whose transcriptions provided important comparative references. My revised transcription of Sloane MS 3189 is the result of independent research, including critical examination of the manuscript and comparison with earlier transcriptions.
+ I gratefully acknowledge the British Library for its preservation of the original manuscripts and the work of Joseph H. Peterson and Kevin, whose transcriptions provided important comparative references. My revised transcription of Sloane MS 3189 is the result of independent research, including critical examination of the manuscript and comparison with earlier transcriptions.
 
 Algumas composições / Arranjos musicais meus podem ser ouvidos em https://audio.com/ana-sofia-antao
 
