@@ -25,6 +25,8 @@ Acknowledgments:
 
 Special thanks to [any collaborators or institutions] for their support and contributions to this project.
 
+Algumas composições / Arranjos musicais meus podem ser ouvidos em https://audio.com/ana-sofia-antao
+
 
 Thanks Copilot! 
 
